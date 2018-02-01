@@ -10,5 +10,3 @@ In February 2014, a UN special commission published a detailed, [400-page accoun
 The crimes entail "extermination, murder, enslavement, torture, imprisonment, rape, forced abortions and other sexual violence, persecution on political, religious, racial and gender grounds, the forcible transfer of populations, the enforced disappearance of persons and the inhumane act of knowingly causing prolonged starvation".
 
 Amnesty International [video](https://www.youtube.com/watch?time_continue=199&v=vCHa6iOtJYY)
-
-[North Korea: Inquiry finds Kim Jong-un should be investigated and prosecuted for crimes against humanity ](https://www.ibanet.org/Article/NewDetail.aspx?ArticleUid=8ae0f29d-4283-4151-a573-a66b2c1ab480)
