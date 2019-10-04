@@ -11,3 +11,5 @@ The crimes entail "extermination, murder, enslavement, torture, imprisonment, ra
 
 Most YouTube videos about this murderous regime are completely inappropriate in that they underlay the topic with funny music and funny talking. Because North Korea is hermetically shut off from the rest of the world there is very little ground footage, not even drone footage.
 Amnesty International [video](https://www.youtube.com/watch?time_continue=199&v=vCHa6iOtJYY)
+
+A bit less murder and torture, but on a bigger scale: [Xinjiang_re-education_camps](https://en.wikipedia.org/wiki/Xinjiang_re-education_camps)
